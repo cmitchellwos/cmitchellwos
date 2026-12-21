@@ -14,6 +14,6 @@ I live in the Aspen area of Colorado, where I spend much of my time doing precis
 
 As career plans go, that one held up rather well.
 
-<!-- ![Golden aspens filling a valley below a mountain ridgeline in autumn](assets/aspen.jpg) -->
+![Golden aspens filling a valley below a mountain ridgeline in autumn](assets/aspen.jpg)
 
 [LinkedIn](https://www.linkedin.com/in/thechrismitchell/)
